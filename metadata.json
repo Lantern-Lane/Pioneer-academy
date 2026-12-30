@@ -1,0 +1,6 @@
+{
+  "name": "Pioneer Academy",
+  "description": "Concept website for Pioneer Academy — home and online tuition in Pritm Nagar with interactive 3D hero and Find a Tutor WhatsApp builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
